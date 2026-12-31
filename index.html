@@ -69,4 +69,41 @@ function makeRequest(){const out=document.getElementById('request');if(!bag.leng
 document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.product').forEach(p=>p.hidden=b.dataset.filter!=='All'&&p.dataset.category!==b.dataset.filter);}));
 function prepareMessage(){const item=document.getElementById('item').value.trim(),msg=document.getElementById('message').value.trim();document.getElementById('contactout').textContent=item||msg?'Message draft: '+(item||'General enquiry')+(msg?' — '+msg:''):'Please add an item or message first.';}
 </script>
+<!-- PASTEL DREAMS COLLECTION -->
+<section style="padding:40px 18px;text-align:center;background:#fff5fb;color:#65445c;">
+  <h2>🌈 Pastel Dreams Collection</h2>
+  <p>Handmade with love and creativity ♡</p>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;max-width:850px;margin:auto;">
+
+    <div style="background:white;padding:20px;border-radius:18px;">
+      <h3>🌸 Crochet Flower Keychains</h3>
+      <p>Sweet handmade crochet accessories.</p>
+      <b>Price: Coming soon</b>
+    </div>
+
+    <div style="background:white;padding:20px;border-radius:18px;">
+      <h3>📖 Crochet Bookmarks</h3>
+      <p>Make your reading time more colourful.</p>
+      <b>Price: Coming soon</b>
+    </div>
+
+    <div style="background:white;padding:20px;border-radius:18px;">
+      <h3>🧶 Other Handmade Creations</h3>
+      <p>Unique little creations made by hand.</p>
+      <b>Price: Depends on design</b>
+    </div>
+
+    <div style="background:white;padding:20px;border-radius:18px;">
+      <h3>🎨 Paintings & Drawings</h3>
+      <p>Original artwork made with imagination.</p>
+      <b>Price: Depends on artwork</b>
+    </div>
+
+  </div>
+
+  <h3 style="margin-top:30px;">♡ How to Order</h3>
+  <p>Contact us through our parent-managed order enquiry form.</p>
+  <p>Local delivery available. Delivery charges will be confirmed before ordering.</p>
+</section>
 </body></html>
