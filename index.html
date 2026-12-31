@@ -1,109 +1,411 @@
-<!doctype html>
+ 
+
+ 
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#fff8fc">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff2fa">
+
 <title>Kitaliya's Universe | Pastel Dreams</title>
+
 <style>
-:root{--ink:#463b55;--muted:#776d83;--pink:#ffd9e8;--lav:#e7ddff;--blue:#d9efff;--mint:#dcf7e9;--yellow:#fff1c9;--paper:#fffafd;--line:#eee5f1}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif}
-header{position:sticky;top:0;z-index:5;background:#fffafdeF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{max-width:1050px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{font-weight:850;font-size:1.05rem;letter-spacing:.2px}.brand span{display:block;font-size:.7rem;color:var(--muted);font-weight:600;letter-spacing:1.5px;text-transform:uppercase}
-nav{display:flex;gap:8px;flex-wrap:wrap}button,.nav a{border:0;border-radius:999px;padding:10px 15px;background:#f5eff9;color:var(--ink);font:inherit;font-weight:650;text-decoration:none;cursor:pointer}
-button.primary{background:var(--ink);color:white}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #9d83e8;outline-offset:2px}
-main{max-width:1050px;margin:auto;padding:24px 20px 60px}
-.hero{padding:48px 28px;border-radius:30px;background:linear-gradient(115deg,var(--pink),var(--lav) 45%,var(--blue));position:relative;overflow:hidden}
-.hero:after{content:"✿  ✧  ♡  ✿";position:absolute;right:24px;bottom:20px;font-size:2rem;opacity:.35;letter-spacing:10px}
-.eyebrow{font-size:.75rem;font-weight:800;letter-spacing:2px;text-transform:uppercase}
-h1{font-size:clamp(2.2rem,7vw,4rem);line-height:1.02;margin:12px 0;max-width:620px}
-.hero p{max-width:530px;line-height:1.6;color:#554963}
-.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
-section{margin-top:42px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap}h2{margin:0 0 6px;font-size:1.65rem}.sub{color:var(--muted);margin:0}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.filters button.active{background:var(--ink);color:white}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:16px}
-.product{background:white;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 8px 25px #49335a0a}
-.art{height:155px;display:grid;place-items:center;font-size:4rem;background:linear-gradient(135deg,var(--pink),var(--lav))}
-.product:nth-child(3n+2) .art{background:linear-gradient(135deg,var(--blue),var(--mint))}
-.product:nth-child(3n) .art{background:linear-gradient(135deg,var(--yellow),var(--pink))}
-.details{padding:15px}.details h3{margin:0 0 5px;font-size:1.05rem}.details p{margin:0;color:var(--muted);font-size:.88rem;min-height:40px}.price-row{display:flex;align-items:center;justify-content:space-between;margin-top:14px;gap:8px}.price{font-weight:800}.small{font-size:.82rem;padding:8px 12px}
-.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}.info{padding:20px;border-radius:20px;background:var(--mint)}.info:nth-child(2){background:var(--yellow)}.info:nth-child(3){background:var(--lav)}
-.info h3{margin:0 0 7px}.info p{margin:0;color:#5f566c;line-height:1.5}
-.panel{background:white;border:1px solid var(--line);border-radius:22px;padding:20px;margin-top:16px}
-.cartline{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
-input,textarea{width:100%;padding:12px;border:1px solid #ded4e5;border-radius:12px;font:inherit;background:white;color:var(--ink)}
-label{display:block;font-weight:650;font-size:.9rem;margin:12px 0 6px}
-footer{text-align:center;color:var(--muted);padding:30px 15px;border-top:1px solid var(--line);font-size:.88rem}
-.notice{font-size:.85rem;color:var(--muted);line-height:1.5}.tag{display:inline-block;background:#fff9;border-radius:999px;padding:5px 10px;font-size:.75rem;font-weight:750}
-@media(max-width:560px){.nav{align-items:flex-start;flex-direction:column}.hero{padding:35px 22px}.hero:after{font-size:1.4rem;right:12px}}
+:root {
+  --pink: #e9a8ca;
+  --purple: #b9a5df;
+  --blue: #b9dff1;
+  --cream: #fff9fc;
+  --text: #634b61;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+.topbar {
+  text-align: center;
+  padding: 42px 16px 32px;
+  background: linear-gradient(135deg,
+    #ffe0ef, #e8dcff, #d9f2ff);
+}
+
+.butterfly {
+  font-size: 62px;
+}
+
+.brand {
+  font-size: clamp(27px, 6vw, 43px);
+  color: #a66b9a;
+  margin: 4px 0;
+}
+
+.tagline {
+  margin: 5px;
+  color: #87677f;
+  letter-spacing: 1px;
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255,255,255,.96);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding: 14px 8px;
+  box-shadow: 0 3px 12px #e9dce7;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #98678f;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.nav a:hover {
+  color: #d47cad;
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: #fff1f8;
+}
+
+.hero h2 {
+  font-size: clamp(27px, 5vw, 42px);
+  color: #b26f9e;
+  margin: 0 0 12px;
+}
+
+.hero p {
+  max-width: 540px;
+  margin: 0 auto 22px;
+}
+
+.button {
+  display: inline-block;
+  background: #d993bd;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #bd78a6;
+}
+
+.section {
+  padding: 52px 18px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 29px;
+  color: #aa719e;
+  margin: 0 0 8px;
+}
+
+.section-intro {
+  margin: 0 auto 30px;
+  max-width: 600px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+  max-width: 1050px;
+  margin: auto;
+  text-align: center;
+}
+
+.product {
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  padding: 22px 18px;
+  box-shadow: 0 5px 18px #eadfe9;
+  border: 1px solid #f5e8f1;
+}
+
+.product-art {
+  height: 135px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg,#ffe7f2,#eee6ff);
+  border-radius: 16px;
+  font-size: 64px;
+}
+
+.product h3 {
+  color: #a66b98;
+  margin-bottom: 5px;
+}
+
+.product p {
+  font-size: 14px;
+}
+
+.price {
+  color: #8e6ab1;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.product .button {
+  margin-top: 8px;
+}
+
+.about {
+  background: #f4edff;
+}
+
+.about-content {
+  max-width: 700px;
+  margin: auto;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
+  gap: 16px;
+  max-width: 850px;
+  margin: 28px auto 0;
+}
+
+.step {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+}
+
+.step span {
+  font-size: 30px;
+}
+
+.delivery {
+  background: #eaf7ff;
+}
+
+.notice {
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 18px;
+  background: white;
+  border-radius: 15px;
+}
+
+.contact {
+  background: #fff0f7;
+}
+
+footer {
+  text-align: center;
+  padding: 28px 15px;
+  background: linear-gradient(120deg,#f7dced,#e8e0ff);
+}
+
+footer h3 {
+  color: #a66b98;
+}
+
+.small {
+  font-size: 12px;
+  opacity: .8;
+}
 </style>
 </head>
+
 <body>
-<header><div class="nav"><div class="brand">Kitaliya's Universe <span>Pastel Dreams · Handmade with care</span></div><nav><a href="#shop">Shop</a><a href="#about">Our story</a><a href="#contact">Contact</a><button onclick="document.querySelector('#cart').scrollIntoView({behavior:'smooth'})">Bag (<span id="count">0</span>)</button></nav></div></header>
+
+<!-- HEADER -->
+<header class="topbar" id="home">
+  <div class="butterfly">🦋</div>
+  <h1 class="brand">Kitaliya's Universe</h1>
+  <p class="tagline">A little universe of handmade happiness ♡</p>
+  <p>🌸 Handmade • Creative • Unique 🌸</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav class="nav">
+  <a href="#home">HOME</a>
+  <a href="#shop">SHOP</a>
+  <a href="#about">ABOUT</a>
+  <a href="#ordering">ORDERING</a>
+  <a href="#contact">CONTACT</a>
+</nav>
+
+<!-- HERO -->
 <main>
-<div class="hero"><span class="eyebrow">A little universe of handmade joy</span><h1>Made with care.<br>Picked with love.</h1><p>Welcome to Kitaliya's Universe — a colourful little catalogue of crochet creations and handmade treasures. Discover something cheerful, thoughtful and uniquely yours.</p><span class="tag">RAINBOW PASTEL COLLECTION</span><div class="actions"><a class="navlink" href="#shop"><button class="primary">Explore the collection</button></a><a href="#about"><button>Meet the brand</button></a></div></div>
+<section class="hero">
+  <h2>Welcome to Pastel Dreams!</h2>
+  <p>
+    Discover a magical collection of crochet,
+    handmade gifts, paintings and drawings.
+    Every little creation has its own story.
+  </p>
+  <a class="button" href="#shop">Explore Our Collection</a>
+</section>
 
-<section id="shop"><div class="section-head"><div><h2>Shop the collection</h2><p class="sub">A few sample listings to help you get started. Edit names and prices before sharing.</p></div></div>
-<div class="filters"><button class="active" data-filter="All">All</button><button data-filter="Crochet">Crochet</button><button data-filter="Accessories">Accessories</button><button data-filter="Gifts">Gifts</button></div>
-<div class="grid" id="products">
-<article class="product" data-category="Crochet"><div class="art">🌼</div><div class="details"><h3>Sunny Crochet Flower</h3><p>A cheerful handmade flower keepsake.</p><div class="price-row"><span class="price">₹___</span><button class="small primary" data-name="Sunny Crochet Flower">Add to bag</button></div></div></article>
-<article class="product" data-category="Accessories"><div class="art">🎀</div><div class="details"><h3>Pastel Bow Charm</h3><p>A sweet little accessory in soft colours.</p><div class="price-row"><span class="price">₹___</span><button class="small primary" data-name="Pastel Bow Charm">Add to bag</button></div></div></article>
-<article class="product" data-category="Crochet"><div class="art">🐻</div><div class="details"><h3>Mini Crochet Buddy</h3><p>A tiny handmade friend for your shelf.</p><div class="price-row"><span class="price">₹___</span><button class="small primary" data-name="Mini Crochet Buddy">Add to bag</button></div></div></article>
-<article class="product" data-category="Gifts"><div class="art">💝</div><div class="details"><h3>Little Gift Set</h3><p>A thoughtful handmade surprise bundle.</p><div class="price-row"><span class="price">₹___</span><button class="small primary" data-name="Little Gift Set">Add to bag</button></div></div></article>
-</div></section>
+<!-- PRODUCTS -->
+<section class="section" id="shop">
+  <h2 class="section-title">🌈 Pastel Dreams Collection</h2>
+  <p class="section-intro">
+    Little things, handmade with creativity and care.
+  </p>
 
-<section id="cart"><h2>Your bag</h2><p class="sub">Your selected items appear here. This demo does not take payments.</p><div class="panel"><div id="cartitems" class="notice">Your bag is empty for now.</div><div class="actions"><button onclick="clearBag()">Clear bag</button><button class="primary" onclick="makeRequest()">Prepare order enquiry</button></div><p id="request" class="notice" aria-live="polite"></p></div></section>
+  <div class="products">
 
-<section id="about"><h2>A little about us</h2><p class="sub">A small handmade brand with a big love for colour and creativity.</p><div class="info-grid"><div class="info"><h3>🌈 Our vibe</h3><p>Rainbow pastels, playful details and joyful handmade pieces.</p></div><div class="info"><h3>🧶 Made by hand</h3><p>Each creation is made with patience and care. Small variations make handmade work special.</p></div><div class="info"><h3>🎁 Made for gifting</h3><p>Little keepsakes, thoughtful surprises and custom ideas.</p></div></div></section>
+    <article class="product">
+      <div class="product-art">🌸</div>
+      <h3>Crochet Flower Keychains</h3>
+      <p>Adorable crochet flowers for your bags and keys.</p>
+      <div class="price">Starting at ₹99</div>
+      <a class="button" href="#contact">Enquire</a>
+    </article>
 
-<section id="contact"><h2>Contact & custom requests</h2><p class="sub">Use this form as a message template. It does not send or store information.</p><div class="panel"><label for="item">What are you interested in?</label><input id="item" placeholder="e.g. Crochet flower or a custom gift"><label for="message">Your message</label><textarea id="message" rows="3" placeholder="Tell us the colours or idea you have in mind."></textarea><div class="actions"><button class="primary" onclick="prepareMessage()">Create message</button></div><p id="contactout" class="notice" aria-live="polite"></p></div><p class="notice">For a real shop, ask a parent or guardian to help manage customer messages, public contact details, orders, delivery and payments. Avoid publishing your home address or personal phone number.</p></section>
-</main>
-<footer>♡ Kitaliya's Universe · Pastel Dreams ♡<br>Handmade happiness in every little detail.</footer>
-<script>
-const bag=[];
-function render(){document.getElementById('count').textContent=bag.reduce((a,b)=>a+b.qty,0);const box=document.getElementById('cartitems');box.innerHTML='';if(!bag.length){box.textContent='Your bag is empty for now.';return;}bag.forEach(x=>{const d=document.createElement('div');d.className='cartline';d.textContent=x.name+' × '+x.qty;box.appendChild(d);});}
-document.querySelectorAll('[data-name]').forEach(b=>b.addEventListener('click',()=>{const found=bag.find(x=>x.name===b.dataset.name);if(found)found.qty++;else bag.push({name:b.dataset.name,qty:1});render();}));
-function clearBag(){bag.length=0;render();document.getElementById('request').textContent='Bag cleared.';}
-function makeRequest(){const out=document.getElementById('request');if(!bag.length){out.textContent='Add an item first.';return;}out.textContent='Order enquiry draft: '+bag.map(x=>x.name+' × '+x.qty).join(', ')+'. Please contact the shop owner to confirm availability, price and delivery.';}
-document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.product').forEach(p=>p.hidden=b.dataset.filter!=='All'&&p.dataset.category!==b.dataset.filter);}));
-function prepareMessage(){const item=document.getElementById('item').value.trim(),msg=document.getElementById('message').value.trim();document.getElementById('contactout').textContent=item||msg?'Message draft: '+(item||'General enquiry')+(msg?' — '+msg:''):'Please add an item or message first.';}
-</script>
-<!-- PASTEL DREAMS COLLECTION -->
-<section style="padding:40px 18px;text-align:center;background:#fff5fb;color:#65445c;">
-  <h2>🌈 Pastel Dreams Collection</h2>
-  <p>Handmade with love and creativity ♡</p>
+    <article class="product">
+      <div class="product-art">📖</div>
+      <h3>Crochet Bookmarks</h3>
+      <p>Colourful handmade companions for your books.</p>
+      <div class="price">Starting at ₹79</div>
+      <a class="button" href="#contact">Enquire</a>
+    </article>
 
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;max-width:850px;margin:auto;">
+    <article class="product">
+      <div class="product-art">🧶</div>
+      <h3>Handmade Creations</h3>
+      <p>Special little handmade gifts and surprises.</p>
+      <div class="price">Price depends on design</div>
+      <a class="button" href="#contact">Enquire</a>
+    </article>
 
-    <div style="background:white;padding:20px;border-radius:18px;">
-      <h3>🌸 Crochet Flower Keychains</h3>
-      <p>Sweet handmade crochet accessories.</p>
-      <b>Price: Coming soon</b>
-    </div>
-
-    <div style="background:white;padding:20px;border-radius:18px;">
-      <h3>📖 Crochet Bookmarks</h3>
-      <p>Make your reading time more colourful.</p>
-      <b>Price: Coming soon</b>
-    </div>
-
-    <div style="background:white;padding:20px;border-radius:18px;">
-      <h3>🧶 Other Handmade Creations</h3>
-      <p>Unique little creations made by hand.</p>
-      <b>Price: Depends on design</b>
-    </div>
-
-    <div style="background:white;padding:20px;border-radius:18px;">
-      <h3>🎨 Paintings & Drawings</h3>
-      <p>Original artwork made with imagination.</p>
-      <b>Price: Depends on artwork</b>
-    </div>
+    <article class="product">
+      <div class="product-art">🎨</div>
+      <h3>Paintings & Drawings</h3>
+      <p>Original artwork, illustrations and creative designs.</p>
+      <div class="price">Price depends on artwork</div>
+      <a class="button" href="#contact">Enquire</a>
+    </article>
 
   </div>
-
-  <h3 style="margin-top:30px;">♡ How to Order</h3>
-  <p>Contact us through our parent-managed order enquiry form.</p>
-  <p>Local delivery available. Delivery charges will be confirmed before ordering.</p>
 </section>
-</body></html>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="about-content">
+    <h2 class="section-title">♡ About Our Universe</h2>
+    <p>
+      Welcome to Kitaliya's Universe, a small creative
+      world where handmade crafts and art come together.
+    </p>
+    <p>
+      From crochet creations to paintings and drawings,
+      we love making unique things that bring happiness.
+    </p>
+    <p><b>Thank you for supporting handmade creativity!</b></p>
+  </div>
+</section>
+
+<!-- ORDERING -->
+<section class="section" id="ordering">
+  <h2 class="section-title">💌 How to Order</h2>
+  <p class="section-intro">
+    Ordering your favourite handmade creation is simple.
+  </p>
+
+  <div class="steps">
+    <div class="step">
+      <span>🛍️</span>
+      <h3>1. Explore</h3>
+      <p>Choose a product you like.</p>
+    </div>
+
+    <div class="step">
+      <span>📝</span>
+      <h3>2. Enquire</h3>
+      <p>Send an order enquiry through our form.</p>
+    </div>
+
+    <div class="step">
+      <span>💗</span>
+      <h3>3. Confirm</h3>
+      <p>Our parent-managed team confirms price and availability.</p>
+    </div>
+
+    <div class="step">
+      <span>📦</span>
+      <h3>4. Delivery</h3>
+      <p>Arrange local delivery after confirmation.</p>
+    </div>
+  </div>
+
+  <div class="notice">
+    <b>Payment information</b>
+    <p>
+      Payment arrangements will be shared privately
+      by our parent-managed order team after an enquiry
+      is reviewed.
+    </p>
+  </div>
+</section>
+
+<!-- DELIVERY -->
+<section class="section delivery">
+  <h2 class="section-title">📦 Delivery Information</h2>
+  <p>Local delivery is available by prior arrangement.</p>
+  <p>Delivery availability and charges will be confirmed before an order is accepted.</p>
+  <p>Thank you for shopping small and supporting handmade art!</p>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <h2 class="section-title">💌 Let's Create Something Special!</h2>
+  <p>Interested in a product or custom artwork?</p>
+  <p>Send us an enquiry below.</p>
+
+  <!-- Replace this placeholder with your parent-managed Google Form URL -->
+  <a class="button"
+     href="https://forms.gle/PASTE-YOUR-FORM-LINK"
+     target="_blank"
+     rel="noopener">
+     Send an Order Enquiry ♡
+  </a>
+
+  <p class="small">
+    The order enquiry form will be available soon.
+  </p>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <h3>🦋 Kitaliya's Universe</h3>
+  <p>A little universe of handmade happiness.</p>
+  <p class="small">© 2026 Kitaliya's Universe</p>
+</footer>
+
+</body>
+</html>
